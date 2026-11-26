@@ -1,0 +1,67 @@
+# Keil MDK-ARM build artifacts
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.uvgui.*
+*.axf
+*.build_log.htm
+*.crf
+*.d
+*.dep
+*.fed
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.obj
+*.plg
+*.tra
+*.__i
+*._ia
+*.bak
+JLinkLog.txt
+
+# IAR EWARM / AT32 IDE build artifacts
+**/iar_*/Debug/
+**/iar_*/Release/
+**/at32_ide/Debug/
+**/at32_ide/Release/
+**/Debug/Exe/
+**/Debug/List/
+**/Debug/Obj/
+**/Release/Exe/
+**/Release/List/
+**/Release/Obj/
+settings/
+*.browse
+*.cout
+*.dni
+*.out
+*.pbd
+*.pbi
+*.pbi.xcl
+*.pbw
+*.sim
+*.wsdt
+*.wspos
+*.xcl
+
+# Compiled firmware outputs
+*.bin
+*.elf
+*.hex
+*.s19
+
+# Eclipse / AT32 IDE / CMake
+.metadata/
+build/
+cmake-build-*/
+
+# OS and editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
